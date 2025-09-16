@@ -1,3 +1,7 @@
+# This must be tested in a 1:3-1:2 Model Glider as well, to cool to ignore
+# Size of PCB will be adjusted to make a better fit in a model, and some features will probably be taken out.
+# Work in progress!
+
 # PCB design for Larus Sensor 
 
 ## Facts
@@ -11,24 +15,3 @@
 - CAN Bus via RJ45
 - RS232 via RJ45
 - USB connectors for STM32, ESP32, GNSS
-
-## Assembled sensor V2.0
-
-![Components Soldered Model](media/v2_full_assembled_front.jpg)
-
-![Components Soldered Model](media/v2_full_assembled_back.jpg)
-
-## PCB design V2.0
-
-![Components Soldered Model](media/v2_soldered_components.jpg)
-
-
-
-## Assembled sensor V1.0
-Static and pitot pressure shall be connected using 5mm inner diameter houses which are typical in a glider
-
-![Assembled 1](media/v1_full_assembled_1.jpg)
-
-![Assembled 2](media/v1_full_assembled_2.jpg)
-
-![Assembled 3](media/v1_full_assembled_3.jpg)
